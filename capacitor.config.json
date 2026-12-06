@@ -1,0 +1,1 @@
+{ "appId": "zm.nanobyte.towersight", "appName": "TowerSight", "webDir": "dist", "server": { "androidScheme": "http", "cleartext": true } }
